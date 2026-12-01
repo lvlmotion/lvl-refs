@@ -8,7 +8,7 @@ has_toc: false
 
 # LEVEL ROM for Android
 
-The phone app for measuring joint range of motion with LEVEL Inez sensors, available by email from [info@lvlmotion.com](mailto:info@lvlmotion.com).
+The phone app for measuring joint range of motion with LEVEL Inez sensors, available [on Google Play](https://play.google.com/store/apps/details?id=com.lvlmotion.approm).
 
 - Live joint range of motion from sensors on the thigh, shank, chest, upper arm or forearm
 - Up to 2 measured segments against an optional reference sensor
