@@ -64,8 +64,6 @@ sensor shows as connected (each labelled **TARGET** or **REFERENCE**), tap
 **START ROM**. Tap a connected sensor to change the colour of its light, which
 helps tell the sensors apart.
 
-<p style="color:#FF3B30;font-size:1.3em"><strong>RETAKE SCREENSHOT #1: ROM scan screen, one sensor with Ref on and two with locations set (box Ref and Location)</strong></p>
-
 ## 3. The measurement screen
 
 The top of the screen shows the mode and status:
@@ -78,11 +76,13 @@ The top of the screen shows the mode and status:
 
 Each target has a card. The large number is the total rotation since Tare, in
 degrees, whatever direction the segment moved. Below it, **rotX**, **rotY** and
-**rotZ** split that same rotation into three angles. In reference mode the
-angles are relative to the reference. **More** shows extra detail, including a
+**rotZ** split that same rotation into turns around the sensor's X, Y and Z
+axes, positive by the right-hand rule; see
+[Sensor axes](about-sensors#sensor-axes) for which way each axis points. In
+reference mode the angles are relative to the reference. In inclinometer mode
+Z stays vertical, so the three angles match the sensor's own axes when it is
+tared lying flat. **More** shows extra detail, including a
 3D view of the sensor; you don't need it for routine measuring.
-
-<p style="color:#FF3B30;font-size:1.3em"><strong>RETAKE SCREENSHOT #2: ROM measurement screen with a target card, the status badges and the ALIGN / TARE / SNAPSHOT buttons (box the three buttons)</strong></p>
 
 ## 4. Align (reference sensor mode only)
 
