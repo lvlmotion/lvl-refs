@@ -61,8 +61,11 @@ The research app for recording LEVEL sensors together with other devices, on a p
 | **Polar H10** chest strap | heart rate, RR intervals, ECG, chest motion | yes | yes | - |
 | **Sony RX0 II cameras** with **Theia** markerless tracking | timecode so video and sensor data line up | - | yes | - |
 | **Vicon** motion capture | start/stop trigger and frame count to line the recordings up | - | yes | - |
+| **Bertec** force plates | ground reaction forces and centre of pressure on the same clock | - | pending | - |
+| **Lab Streaming Layer (LSL)** | live sensor streams for LSL-based lab tools | - | pending | pending |
+| **ROS 2** | live sensor data as ROS 2 topics, for robotics and teleoperation | - | pending | pending |
 
-How each one lines up with the sensor data is on its own page in the [LEVEL Collector for Windows](desktop-recorder) guide.
+"pending" means the integration is planned but not available yet. How each available one lines up with the sensor data is on its own page in the [LEVEL Collector for Windows](desktop-recorder) guide.
 
 ### [LEVEL Mobility for Android](mobility)
 
