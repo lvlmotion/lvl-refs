@@ -1,6 +1,6 @@
 ---
 title: LEVEL Collector for Windows
-description: the Windows app - recording LEVEL sensors alongside Polar H10, Sony cameras and Vicon on one clock
+description: LEVEL Collector for Windows - record LEVEL Inez sensors through the LEVEL Hub alongside Polar H10, Sony cameras and Vicon, all on one clock
 nav_order: 4
 has_children: true
 has_toc: false

@@ -1,7 +1,7 @@
 ---
 title: About Sensors
 parent: Hardware
-description: sensor basics - charging, waking, resetting, what the LED means, and the sensor's axes
+description: LEVEL Inez sensor basics - USB-C charging and battery levels, waking and sleeping, the reset button, LED light patterns, and the X, Y and Z axes
 nav_order: 2
 ---
 

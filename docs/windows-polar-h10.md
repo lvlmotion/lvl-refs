@@ -1,7 +1,7 @@
 ---
 title: Polar H10
 parent: LEVEL Collector for Windows
-description: recording ECG, accelerometer and heart rate from a Polar H10 chest strap alongside the IMU sensors
+description: Recording ECG, accelerometer and heart rate from a Polar H10 chest strap in LEVEL Collector for Windows, on the same clock as the IMU sensors
 nav_order: 7
 ---
 

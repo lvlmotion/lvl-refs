@@ -1,6 +1,6 @@
 ---
 title: Hardware
-description: LEVEL Inez sensors and the LEVEL Hub - handling, placement and firmware
+description: LEVEL Inez wearable 6-axis IMU sensors and the LEVEL Hub USB receiver - handling, where to place sensors on the body, and firmware updates over Bluetooth
 nav_order: 2
 has_children: true
 has_toc: false

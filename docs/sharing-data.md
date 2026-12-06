@@ -1,7 +1,7 @@
 ---
 title: Sharing Recorded Data
 parent: LEVEL Collector for Android
-description: how to send session data off the phone, right after recording or later with My Files
+description: How to get LEVEL Collector for Android session data (one CSV file per sensor) off the phone, right after recording or later with My Files
 nav_order: 2
 ---
 

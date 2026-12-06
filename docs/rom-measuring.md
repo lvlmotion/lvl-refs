@@ -1,7 +1,7 @@
 ---
 title: Measuring Range of Motion
 parent: LEVEL ROM for Android
-description: connect sensors, choose inclinometer or reference mode, then Align, Tare and Snapshot
+description: How to measure joint range of motion in LEVEL ROM - connect sensors, choose inclinometer or reference sensor mode, then Align, Tare and Snapshot
 nav_order: 1
 ---
 

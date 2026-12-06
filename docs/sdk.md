@@ -1,6 +1,6 @@
 ---
 title: LEVEL Sensor SDK for Android
-description: stream LEVEL Inez sensors into your own Android app
+description: Android SDK (beta) to stream LEVEL Inez IMU sensors into your own app over Bluetooth LE - 100 Hz accelerometer and gyroscope data per sensor
 nav_order: 7
 ---
 

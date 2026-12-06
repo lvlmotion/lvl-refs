@@ -51,7 +51,7 @@ lvl-refs/
    ```
    ---
    title: Your Page Title
-   description: one-line summary shown in the landing-page list
+   description: the search-result snippet (meta description) - plain ASCII, under ~155 characters, only what the page says
    nav_order: <position in the sidebar>
    ---
    ```

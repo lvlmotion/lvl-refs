@@ -1,7 +1,7 @@
 ---
 title: Quick Start
 parent: LEVEL Collector for Windows
-description: the order to get every system ready for a take, what to check and calibrate on each, recording, and the status sidebar
+description: Quick start for LEVEL Collector for Windows - getting every system ready for a take, what to check and calibrate, recording, the status sidebar
 nav_order: 3
 ---
 

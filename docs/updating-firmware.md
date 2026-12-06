@@ -1,7 +1,7 @@
 ---
 title: Updating Firmware
 parent: Hardware
-description: how to update a sensor or the dongle over Bluetooth with nRF Connect Device Manager
+description: How to update LEVEL Inez sensor or LEVEL Hub firmware over Bluetooth (BLE) from a phone with the nRF Connect Device Manager app
 nav_order: 4
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: Vicon
 parent: LEVEL Collector for Windows
-description: starting Nexus from the Collector (or the reverse), Vicon frame timing, force plates
+description: Vicon with LEVEL Collector for Windows - starting Nexus from the Collector or the reverse, Vicon frame timing, and force plates
 nav_order: 9
 ---
 

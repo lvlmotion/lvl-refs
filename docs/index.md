@@ -1,5 +1,6 @@
 ---
 title: Home
+description: Guides and specs for LEVEL Inez wearable 6-axis IMU sensors, the LEVEL Hub, the LEVEL Collector research app, the gait and ROM apps, and the Android SDK
 nav_order: 1
 ---
 

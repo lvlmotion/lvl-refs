@@ -1,7 +1,7 @@
 ---
 title: Collecting Data
 parent: LEVEL Collector for Android
-description: how to connect sensors, set up a profile, and record a session
+description: How to record a session in LEVEL Collector for Android - prepare and connect LEVEL Inez sensors, create a profile, record and save the data
 nav_order: 1
 ---
 

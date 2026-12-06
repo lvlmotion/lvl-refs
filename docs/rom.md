@@ -1,6 +1,6 @@
 ---
 title: LEVEL ROM for Android
-description: the phone app - measuring joint range of motion
+description: LEVEL ROM for Android - phone app for measuring joint range of motion live with LEVEL Inez sensors on the thigh, shank, chest, upper arm or forearm
 nav_order: 6
 has_children: true
 has_toc: false
