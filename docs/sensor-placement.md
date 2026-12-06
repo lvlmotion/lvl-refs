@@ -1,7 +1,7 @@
 ---
 title: Sensor Placement Guide
 parent: Hardware
-description: where to place each sensor on the body and why
+description: Where to place LEVEL Inez sensors on the body - standard setups for walking, Timed Up and Go and balance, every supported location, and why
 nav_order: 3
 ---
 

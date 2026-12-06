@@ -1,6 +1,6 @@
 ---
 title: LEVEL Mobility for Android
-description: the clinical phone app - gait and mobility tests
+description: LEVEL Mobility for Android - clinical phone app, in development, that turns LEVEL Inez sensor recordings into gait and mobility results
 nav_order: 5
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: Settings
 parent: LEVEL Collector for Windows
-description: the Settings tab - Collector settings (root folder, on launch, Python), the sync table (who starts a take), and the per-system settings
+description: LEVEL Collector for Windows Settings tab - root folder, on launch, Python environment, the sync table (who starts a take), per-system settings
 nav_order: 2
 ---
 

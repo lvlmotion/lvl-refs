@@ -1,7 +1,7 @@
 ---
 title: Sony Cameras and Theia
 parent: LEVEL Collector for Windows
-description: starting Sony cameras from the Collector, timecode audio (LTC), the control box clock, aligning clips to the PC clock, Theia
+description: Sony cameras and Theia with LEVEL Collector for Windows - starting cameras, LTC timecode audio, the control box clock, aligning clips to the PC clock
 nav_order: 8
 ---
 

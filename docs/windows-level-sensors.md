@@ -1,7 +1,7 @@
 ---
 title: LEVEL Sensors
 parent: LEVEL Collector for Windows
-description: connecting and recording LEVEL Inez sensors through the LEVEL Hub - rate, the sensor table, time sync, files
+description: Recording LEVEL Inez IMU sensors in LEVEL Collector for Windows through the LEVEL Hub - sampling rate, the sensor table, time sync, files
 nav_order: 6
 ---
 

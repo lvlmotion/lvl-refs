@@ -1,6 +1,6 @@
 ---
 title: LEVEL Collector for Android
-description: the phone app - recording sessions and sharing the data
+description: LEVEL Collector for Android - the research phone app for recording LEVEL Inez sensors and sharing the session data, available on Google Play
 nav_order: 3
 has_children: true
 has_toc: false

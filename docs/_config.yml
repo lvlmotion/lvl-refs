@@ -1,9 +1,11 @@
 title: LEVEL References
 description: Reference material for LEVEL Motion sensors and apps
+url: https://refs.lvlmotion.com
 remote_theme: just-the-docs/just-the-docs
 color_scheme: level
 plugins:
   - jekyll-remote-theme
+  - jekyll-sitemap
 
 defaults:
   - scope:

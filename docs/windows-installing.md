@@ -1,7 +1,7 @@
 ---
 title: Installing and Updating
 parent: LEVEL Collector for Windows
-description: installing the Collector, updates, and getting help
+description: Installing and updating LEVEL Collector for Windows, and where to get help
 nav_order: 1
 ---
 

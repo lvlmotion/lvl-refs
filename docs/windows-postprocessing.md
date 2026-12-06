@@ -1,7 +1,7 @@
 ---
 title: Post-processing a Recording
 parent: LEVEL Collector for Windows
-description: the Postproc tab - opening and plotting the last take, and putting every system on the PC clock with Align
+description: LEVEL Collector for Windows Postproc tab - open and plot the last take, and put every system's data on the PC clock with Align to PC clock
 nav_order: 5
 ---
 
