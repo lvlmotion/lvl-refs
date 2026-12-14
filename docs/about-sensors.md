@@ -47,16 +47,21 @@ on movement, or stops responding, press the reset button and it will restart.
 ## LED light patterns
 
 The sensor has a single multi-colour LED that shows what the device is doing.
-The colour tells you the broad state; the pattern (solid, breathing, or
-blinking) tells you the mode within that state.
+The pattern (breathing, solid, or blinking) tells you what the sensor is doing.
+The colour is the one you chose for that sensor, unless the battery is low or
+the sensor is charging.
 
-| What the sensor is doing        | Colour            | Pattern                                  |
-|---------------------------------|-------------------|------------------------------------------|
-| Idle, waiting for connection    | User Define       | Breathing (smooth fade up and down)      |
-| Connected, not recording        | User Define       | Solid                                    |
-| Recording (streaming data)      | User Define       | Blinking (short on, longer off)          |
-| Error                           | Red               | Solid                                    |
-| Deep sleep                      | No light          | -                                        |
+| What the sensor is doing        | Colour             | Pattern                                  |
+|---------------------------------|--------------------|------------------------------------------|
+| Starting up                     | White              | Solid, briefly                           |
+| Idle, waiting for connection    | Your chosen colour | Breathing (smooth fade up and down)      |
+| Connected, not recording        | Your chosen colour | Solid                                    |
+| Recording (streaming data)      | Your chosen colour | Blinking (short on, longer off)          |
+| Low battery                     | Red                | Same pattern as above, in red            |
+| Charging, not connected         | Red                | Solid, dim                               |
+| Fully charged, not connected    | Green              | Solid, dim                               |
+| Button press sent to the app    | Red                | One quick flash                          |
+| Deep sleep                      | No light           | -                                        |
 
 **Breathing** means the light fades smoothly up and down. You see this while the
 sensor is powered on and waiting to connect (or after it disconnects and returns
@@ -65,16 +70,27 @@ to waiting).
 **Blinking (recording)** is a distinct on/off rhythm. This is the pattern to
 look for to confirm a sensor is actively recording.
 
-**Solid** means steady, constant light with no change. Used for the connected
-and error states.
+**Solid** means steady, constant light with no change. In your chosen colour, the
+sensor is connected but not recording.
+
+**Red** means the battery is low if the sensor is not plugged in. The pattern
+stays the same, so a sensor that is recording on a low battery blinks red. It
+has under an hour of recording left: recharge it as soon as you can.
+
+**On the charger**, a sensor that is not connected shows dim solid red while it
+charges and dim solid green when it is full. A sensor that is connected or
+recording keeps its usual light while it charges.
 
 ### Notes
 
 - **Colours can be customised.** The sensor colour (used for the idle,
   connected, and recording states) can be changed per sensor from the app, so a
-  deployment may use different colours.
+  deployment may use different colours. Avoid red, so that you can tell when the
+  battery is low.
 - **No light at all** means the sensor is asleep or the battery is fully
   depleted.
+- **Older firmware** does not show the low battery and charging lights. See
+  [Updating Firmware](updating-firmware).
 
 ## Sensor axes
 
