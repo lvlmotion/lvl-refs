@@ -51,17 +51,16 @@ The pattern (breathing, solid, or blinking) tells you what the sensor is doing.
 The colour is the one you chose for that sensor, unless the battery is low or
 the sensor is charging.
 
-| What the sensor is doing        | Colour             | Pattern                                  |
-|---------------------------------|--------------------|------------------------------------------|
-| Starting up                     | White              | Solid, briefly                           |
-| Idle, waiting for connection    | Your chosen colour | Breathing (smooth fade up and down)      |
-| Connected, not recording        | Your chosen colour | Solid                                    |
-| Recording (streaming data)      | Your chosen colour | Blinking (short on, longer off)          |
-| Low battery                     | Red                | Same pattern as above, in red            |
-| Charging, not connected         | Red                | Solid, dim                               |
-| Fully charged, not connected    | Green              | Solid, dim                               |
-| Button press sent to the app    | Red                | One quick flash                          |
-| Deep sleep                      | No light           | -                                        |
+| What the sensor is doing     | Sensor plugged in | Colour             | Pattern                                |
+|------------------------------|-------------------|--------------------|----------------------------------------|
+| Idle, waiting for connection | No                | Your chosen colour | Breathing (smooth fade up and down)    |
+| Connected, not recording     | Yes or no         | Your chosen colour | Solid                                  |
+| Recording (streaming data)   | Yes or no         | Your chosen colour | Blinking (short on, longer off)        |
+| Button press sent to the app | Yes or no         | Red                | One quick flash                        |
+| Low battery                  | No                | Red                | Breathing, solid or blinking, as above |
+| Charging, not connected      | Yes               | Red                | Solid, dim                             |
+| Fully charged, not connected | Yes               | Green              | Solid, dim                             |
+| No battery / deep sleep      | Yes or no         | No light           | -                                      |
 
 **Breathing** means the light fades smoothly up and down. You see this while the
 sensor is powered on and waiting to connect (or after it disconnects and returns
