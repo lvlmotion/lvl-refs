@@ -53,10 +53,10 @@ the sensor is charging.
 
 | What the sensor is doing     | Connected to phone | Sensor plugged in | Colour             | Pattern                             |
 |------------------------------|--------------------|-------------------|--------------------|-------------------------------------|
-| Idle, waiting for connection | No                 | No                | Your chosen colour | Breathing (smooth fade up and down) |
 | Connected, not recording     | Yes                | Either            | Your chosen colour | Solid                               |
 | Recording (streaming data)   | Yes                | Either            | Your chosen colour | Blinking (short on, longer off)     |
 | Button press sent to the app | Yes                | Either            | Red                | One quick flash                     |
+| Idle, waiting for connection | No                 | No                | Your chosen colour | Breathing (smooth fade up and down) |
 | Low battery                  | Either             | No                | Red                | Breathing, solid or blinking        |
 | Charging                     | No                 | Yes               | Red                | Solid, dim                          |
 | Fully charged                | No                 | Yes               | Green              | Solid, dim                          |
