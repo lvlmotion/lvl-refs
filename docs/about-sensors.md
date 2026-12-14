@@ -88,8 +88,6 @@ recording keeps its usual light while it charges.
   battery is low.
 - **No light at all** means the sensor is asleep or the battery is fully
   depleted.
-- **Older firmware** does not show the low battery and charging lights. See
-  [Updating Firmware](updating-firmware).
 
 ## Sensor axes
 
